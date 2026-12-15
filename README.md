@@ -15,7 +15,7 @@
 
 ## ⚡ About & What I Build
 
-I am **Padmanabhan S** (`@Sabareesh98421`), a **Software Engineer & QA at Buzl Digital Solutions** (previously Full-Stack Web Developer & Junior Infrastructure Admin at **Infocerv Solutions**) based in Bengaluru and Courtallam, Tamil Nadu.
+I am **Padmanabhan S** (`@Sabareesh98421`), a **Software Engineer & Frontend Developer at Buzl Digital Solutions** (Junior Infrastructure Admin at **Infocerv Solutions**) based in Bengaluru and Courtallam, Tamil Nadu.
 
 - **Full-Stack Web & API Development:** Building web applications and backend services with **TypeScript, JavaScript, Angular, Next.js, Node.js, Express, and Bun + Elysia**, backed by **PostgreSQL (Prisma / Supabase), MongoDB, SQLite, and Redis**.
 - **Performance & Production Impact:** Developed a real-time Angular & Node.js chat application supporting **100+ concurrent users**, optimized MongoDB queries to reduce retrieval time by **30%**, and built reusable Angular components that cut development time by **15%**.
